@@ -1,4 +1,4 @@
-# FCU Projetos Execução — atualização de 31/10/2026
+# FCU Projetos Execução — programações de 31/10/2026 e atendimento ao cliente de 24/12/2026
 
 Site: https://gilmar655.github.io/FCU_Projetos_Execu-o/
 
@@ -9,6 +9,19 @@ Site: https://gilmar655.github.io/FCU_Projetos_Execu-o/
 - Período disponível: 01/01/2026 a 13/12/2026, incluindo programações futuras.
 - 4.809 projetos com localização; 6.249 sem localização suficiente nos arquivos fornecidos.
 - 13.864 registros com links de localização: 11.859 pelas coordenadas da FCU e 2.005 pelo código exato do equipamento da base Buscape.
+
+## Atendimento ao cliente — 24/12/2026
+
+- Fonte: planilha `FCU - atendimento ao cliente`, extração de 24/12/2026: 66 projetos, 41 notas e 51 colunas.
+- É uma base separada: nenhum desses projetos ou notas aparece na base de programações de 31/10/2026. Por isso ela foi acrescentada, sem substituir nem alterar as programações, e não entra nos indicadores de execução.
+- `KPI Projeto`: 39 em Carteira, 26 em Elaboração e 1 Cancelado.
+- 60 projetos têm coordenadas na planilha; 6 não têm. Nenhuma coordenada foi estimada.
+- 31 projetos estão sem `Ups_Plan`. O total de UPS planejada soma apenas os 35 informados.
+- Datas `01/01/1900` são o preenchimento da planilha para data não informada. Nenhum projeto tem data em `Data_Max_Prog`, embora `Qtde_Programacoes` traga 1 em todas as linhas; os valores originais foram mantidos.
+- `custo_total_cto` e `custo_total_clientes` se repetem em todos os projetos da mesma nota. Não some por linha.
+- Em 6 linhas, o nome do cliente aparenta ser de pessoa física e foi substituído por “Nome não publicado”, porque este repositório é público. Os demais valores são idênticos aos da planilha.
+- Colunas acrescentadas: Google Maps, Waze e Situação da Localização.
+- Excel publicado: `FCU_Atendimento_ao_Cliente_24_12_2026.xlsx`.
 
 ## Como consultar
 
@@ -30,6 +43,6 @@ O “último status” é o status do registro com maior data de programação, 
 
 ## Atualização e publicação
 
-`data.js` contém as três abas compactadas, sem depender de serviços externos. `app.js` monta os indicadores e o histórico. `excel.js` e `jszip.min.js` permitem importação e exportação local. A base importada no navegador vale apenas para aquele navegador até ser publicada no GitHub.
+`data.js` contém as quatro abas compactadas (três de programações e uma de atendimento ao cliente), sem depender de serviços externos. `app.js` monta os indicadores e o histórico. `excel.js` e `jszip.min.js` permitem importação e exportação local. A base importada no navegador vale apenas para aquele navegador até ser publicada no GitHub.
 
 Ao publicar uma nova base, mantenha `data.js` e o Excel completo da mesma atualização, atualize a versão dos arquivos no `index.html` e verifique o GitHub Pages na branch `main`. A publicação atual inclui todas as programações da fonte de 31/10/2026, sem agregar bases antigas que poderiam repetir eventos. Os arquivos históricos anteriores no repositório não alimentam a consulta atual.

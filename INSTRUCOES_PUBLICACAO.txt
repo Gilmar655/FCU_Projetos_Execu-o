@@ -11,3 +11,8 @@ Consulta: clique no código do projeto para abrir o histórico.
 Detalhes do método no README.md.
 
 Site: https://gilmar655.github.io/FCU_Projetos_Execu-o/
+
+ATENDIMENTO AO CLIENTE — 24/12/2026
+
+Base acrescentada: 66 projetos, 41 notas, 51 colunas. As programações de 31/10/2026 não foram alteradas.
+Excel: FCU_Atendimento_ao_Cliente_24_12_2026.xlsx.
