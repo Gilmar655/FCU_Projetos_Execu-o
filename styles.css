@@ -12,3 +12,4 @@
 .att-bar.static:hover{background:none}.att-filters .searchlabel{grid-column:span 2}@media(min-width:1600px){.filter-grid.att-filters{grid-template-columns:repeat(6,1fr)}}
 #tableWrap.att-table th:first-child,#tableWrap.att-table td:first-child{width:auto;min-width:175px;max-width:none;overflow:visible;font-size:13px}
 @media(max-width:1150px){.analysis-grid>*{min-width:0}}@media(max-width:760px){.trend{overflow-x:auto}.sidebar nav a[href="atendimento.html"],.sidebar nav a[href="index.html"]{display:block}}
+@media(max-width:760px){.sidebar .brand{flex-shrink:0}.sidebar nav a:first-child{display:none}}
