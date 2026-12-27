@@ -1,9 +1,8 @@
-FCU - ATENDIMENTO AO CLIENTE - BASE DE 24/12/2026
+FCU PROJETOS EXECUCAO - BASE DE 27/12/2026
 
-Painel atual: index.html, app.js, data.js e styles.css.
-Dados: 66 projetos, 41 notas, 51 colunas.
-Planilha: FCU_Atendimento_ao_Cliente_24_12_2026.xlsx.
-Arquivo das programacoes de 31/10/2026: programacoes_31_10_2026.html.
+Execucao (index.html): 30.795 programacoes, 12.118 projetos, 4.753 com localizacao.
+Excel completo: FCU_Projetos_Atualizado_27_12_2026.xlsx.
+Atendimento ao cliente (atendimento.html): 66 projetos, 41 notas, planilha de 24/12/2026.
 Detalhes no README.md.
 
 Site: https://gilmar655.github.io/FCU_Projetos_Execu-o/
