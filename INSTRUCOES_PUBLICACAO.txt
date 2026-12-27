@@ -1,18 +1,9 @@
-ATUALIZAÇÃO FCU — 31/10/2026
+FCU - ATENDIMENTO AO CLIENTE - BASE DE 24/12/2026
 
-1. Extraia o ZIP.
-2. Publique os arquivos da pasta FCU_Projetos_Execucao na raiz do repositório Gilmar655/FCU_Projetos_Execu-o.
-3. Substitua os arquivos de mesmo nome. Preserve os demais arquivos históricos do repositório.
-4. Aguarde a conclusão do GitHub Pages.
-
-Dados: 27.690 programações; 11.058 projetos; 4.809 com localização.
-Excel completo: FCU_Projetos_Atualizado_31_10_2026.xlsx.
-Consulta: clique no código do projeto para abrir o histórico.
-Detalhes do método no README.md.
+Painel atual: index.html, app.js, data.js e styles.css.
+Dados: 66 projetos, 41 notas, 51 colunas.
+Planilha: FCU_Atendimento_ao_Cliente_24_12_2026.xlsx.
+Arquivo das programacoes de 31/10/2026: programacoes_31_10_2026.html.
+Detalhes no README.md.
 
 Site: https://gilmar655.github.io/FCU_Projetos_Execu-o/
-
-ATENDIMENTO AO CLIENTE — 24/12/2026
-
-Base acrescentada: 66 projetos, 41 notas, 51 colunas. As programações de 31/10/2026 não foram alteradas.
-Excel: FCU_Atendimento_ao_Cliente_24_12_2026.xlsx.
